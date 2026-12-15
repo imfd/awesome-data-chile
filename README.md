@@ -142,6 +142,9 @@
 [Datasets - Listados de Airbnb](http://insideairbnb.com/get-the-data)\
 *Inside Airbnb.* Datos sobre listados de alojamiento en distintas ciudades del mundo, incluyendo Santiago de Chile, publicados en Airbnb.
 
+[API y Datasets - Propilot Datos Públicos de Chile](https://propilot.ai/devs)\
+*Propilot (agregador con trazabilidad a fuentes oficiales: SII, RES, Diario Oficial, CNE, MINEDUC MiFuturo, FONASA, ChileCompra, CMF y Banco Central).* Consulta abierta sin registro (web, REST JSON/CSV y servidor MCP) de empresas chilenas, precios de combustibles por comuna, sueldos y empleabilidad de carreras, Bonos PAD, compras públicas e indicadores económicos con período, unidad y referencia a la fuente primaria.
+
 
 # Investigación y Desarrollo
 
